@@ -211,3 +211,10 @@ cd ../04-event-driven-crm-sync && python demo.py && python -m pytest -v
 Bu müfredat, modern gelir mühendisliği pratiklerini açık kaynak standartlarında geliştirmek amacıyla oluşturulmuştur. Yeni sinyal kaynakları, zenginleştirme algoritmaları veya ajan mimarisi iyileştirmeleri için Pull Request gönderebilirsiniz.
 
 **Lisans:** [MIT License](LICENSE)
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
