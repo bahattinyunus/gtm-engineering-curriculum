@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# gtm-engineering-curriculum: Otonom Gelir Mimarisi ve Pazara Giriş Mühendisliği
 
 > *"Yazılım dünyayı yiyor; ancak yapay zeka ve otonom veri boru hatları, yazılımın pazara sunulma biçimini yeniden inşa ediyor."*  
